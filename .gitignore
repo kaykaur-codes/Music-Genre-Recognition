@@ -1,0 +1,43 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model files (large binary files)
+best_model_segments.joblib
+
+# Data files (large CSV files)
+features.csv
+features_segments.csv
+
+# Audio files (dataset)
+genres/**/*.au
+genres/**/*.*
+
+# User files
+music/
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# Environment variables
+.env
+.env.local
+*.pyc
+*.pyo
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
